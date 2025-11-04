@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Predicción de Rating de Libros</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest"></script>
+  <script src="script.js" defer></script>
+  <style>
+    body { font-family: Arial; background: #f8f8f8; text-align: center; margin-top: 50px; }
+    input { margin: 10px; padding: 8px; width: 200px; }
+    button { padding: 10px 20px; background-color: #007bff; color: white; border: none; border-radius: 5px; cursor: pointer; }
+    button:hover { background-color: #0056b3; }
+    .resultado { margin-top: 20px; font-size: 20px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Predicción de Rating de Libros</h1>
+  
+  <label>Páginas:</label><br>
+  <input type="number" id="pages" placeholder="Ej: 320"><br>
+  
+  <label>Ratings count:</label><br>
+  <input type="number" id="ratings" placeholder="Ej: 1500"><br>
+  
+  <label>Text reviews count:</label><br>
+  <input type="number" id="reviews" placeholder="Ej: 80"><br>
+  
+  <button onclick="predecir()">Predecir</button>
+  
+  <div class="resultado" id="resultado"></div>
+</body>
+</html>
